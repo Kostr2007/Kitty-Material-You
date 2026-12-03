@@ -1,4 +1,10 @@
+![Material You / Движение в терминале](docs/material-you-suite.svg)
+
 # Kitty Material You
+
+> **Движение в терминале** · Форк kitty: пружины, фигуры M3 и нативный морфинг палитры.
+
+[Демонстрация](#демонстрация) · [Установка](#установка) · [Как работает связка с Material-You-Terminal](#как-работает-связка-с-material-you-terminal)
 
 Форк терминала [kitty](https://github.com/kovidgoyal/kitty) в стиле **Material You
 (Material Design 3)**: пружинная физика анимаций, фигуры M3 (скруглённый курсор,
@@ -272,3 +278,11 @@ nix flake check                   # сборка пакета с тестами 
 
 GPL-3.0, как и kitty. Kitty Material You основан на
 [kitty](https://github.com/kovidgoyal/kitty) © Kovid Goyal и контрибьюторы.
+
+## Экосистема Material You
+
+Связанные части рабочего стола, которые можно подключать отдельно.
+
+[Material-You-Terminal](https://github.com/Kostr2007/Material-You-Terminal) · палитра терминала  
+[Wallpaper-MY](https://github.com/Kostr2007/Wallpaper-MY) · генератор обоев  
+[Rofi-Material-You](https://github.com/Kostr2007/Rofi-Material-You) · лаунчер приложений
