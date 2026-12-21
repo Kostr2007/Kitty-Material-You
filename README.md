@@ -1,33 +1,45 @@
-![Material You / Движение в терминале](docs/material-you-suite.svg)
+<p align="center">
+  <a name="kitty-material-you"></a><img src="docs/material-you-suite.svg" width="100%" alt="Kitty Material You">
+</p>
 
-# Kitty Material You
+<p align="center">
+  Переключи вкладку или смени обои. За курсором тянется упругий след, а открытые окна плавно меняют палитру.
+</p>
 
-> **Движение в терминале** · Форк kitty: пружины, фигуры M3 и нативный морфинг палитры.
+<p align="center">
+  <a href="#установка"><img src="docs/readme/download.svg" width="145" alt="Установка"></a>
+  <a href="https://raw.githubusercontent.com/Kostr2007/Kitty-Material-You/main/docs/material-you/demo.mp4"><img src="docs/readme/play.svg" width="108" alt="Видео"></a>
+  <a href="#как-работает-связка-с-material-you-terminal"><img src="docs/readme/paint.svg" width="126" alt="Палитра"></a>
+</p>
 
-[Демонстрация](#демонстрация) · [Установка](#установка) · [Как работает связка с Material-You-Terminal](#как-работает-связка-с-material-you-terminal) · [Карта проекта](docs/PROJECT-MAP.md)
-
-Форк терминала [kitty](https://github.com/kovidgoyal/kitty) в стиле **Material You
-(Material Design 3)**: пружинная физика анимаций, фигуры M3 (скруглённый курсор,
-вкладки-«таблетки», окна-карточки), нативный плавный морфинг цветов и набор Material
-шейдеров. Ставится через Nix flake и работает в паре с
-[Material-You-Terminal](https://github.com/Kostr2007/Material-You-Terminal): палитра из
-обоев → kitty, fish, starship, fastfetch.
-
-*A fork of the kitty terminal with Material Design 3 motion and shapes: spring physics,
-a jelly cursor trail, rounded cursors, pill shaped tabs, native color morphing and
-Material shaders. Ships as a Nix flake and integrates with Material-You-Terminal.*
+<p align="center">
+  <sub><a href="docs/PROJECT-MAP.md">Карта проекта</a> &nbsp;·&nbsp; <a href="https://github.com/Kostr2007#проекты">Все проекты</a></sub>
+</p>
 
 ## Демонстрация
 
-Запись настоящего Kitty Material You: пружинный след курсора, вкладки-таблетки и плавный переход между тёмной и светлой палитрами.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/material-you/dark.png">
+  <img src="docs/material-you/demo.gif" width="100%" alt="Вкладки Kitty, след курсора и переход между тёмной и светлой палитрами">
+</picture>
 
-![Демонстрация Kitty Material You](docs/material-you/demo.gif)
+Это форк [kitty](https://github.com/kovidgoyal/kitty) с пружинными переходами, скруглёнными вкладками и шейдерами Material 3. Палитру для kitty, fish, Starship и Fastfetch создаёт [Material You Terminal](https://github.com/Kostr2007/Material-You-Terminal).
 
-[Видео MP4](docs/material-you/demo.mp4) · [Повторить запись в облаке](https://github.com/Kostr2007/Kitty-Material-You/actions/workflows/record-demo.yml)
+<p align="center">
+  <a href="docs/material-you/dark.png"><img src="docs/material-you/dark.png" width="49%" alt="Тёмная тема Kitty"></a>
+  <a href="docs/material-you/light.png"><img src="docs/material-you/light.png" width="49%" alt="Светлая тема Kitty"></a>
+</p>
 
-![Тёмная тема: вкладки-таблетки, окна-карточки, «желейный» след курсора](docs/material-you/dark.png)
+[Демонстрация](#демонстрация) · [Видео MP4](docs/material-you/demo.mp4) · [Повторить запись в облаке](https://github.com/Kostr2007/Kitty-Material-You/actions/workflows/record-demo.yml)
 
-![Светлая тема](docs/material-you/light.png)
+<details>
+<summary>In English</summary>
+
+A fork of the kitty terminal with Material Design 3 motion and shapes: spring physics,
+a jelly cursor trail, rounded cursors, pill shaped tabs, native color morphing and
+Material shaders. Ships as a Nix flake and integrates with Material-You-Terminal.
+
+</details>
 
 ## Что нового по сравнению с kitty
 
@@ -281,7 +293,7 @@ GPL-3.0, как и kitty. Kitty Material You основан на
 
 ## Экосистема Material You
 
-Связанные части рабочего стола, которые можно подключать отдельно.
+[Forma M3](https://github.com/Kostr2007/Forma-M3) объединяет панель, поиск и экран входа. Другие части рабочего стола можно подключить отдельно.
 
 [Material-You-Terminal](https://github.com/Kostr2007/Material-You-Terminal) · палитра терминала  
 [Wallpaper-MY](https://github.com/Kostr2007/Wallpaper-MY) · генератор обоев  
