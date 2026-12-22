@@ -2227,8 +2227,8 @@ The tab bar style, can be one of:
     (See also :opt:`tab_powerline_style`)
 :code:`material`
     Material You: each tab is a separate pill shaped chip, the active tab is
-    filled with :opt:`active_tab_background`, the others with
-    :opt:`inactive_tab_background`, on the :opt:`tab_bar_background`. Needs a
+    filled with :code:`active_tab_background`, the others with
+    :code:`inactive_tab_background`, on the :opt:`tab_bar_background`. Needs a
     font with the powerline round symbols, such as a Nerd Font, which kitty
     bundles. Vertical tab bars use the round powerline style.
 :code:`custom`
